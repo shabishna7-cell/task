@@ -16,10 +16,21 @@
         <a href="#offer2">Offers</a>
         <a href="#blog2">Blog</a>
     </nav>
+    <a href="#blog2"
+<button class="login">Enroll</button>
+</a>
     <div class="icon">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-cart-shopping"></i> 
     </div>
+    </div>
+
+    <div class="moving-text">
+        <div class="area">
+        <p id="text">Welcome to shop-easy!shop smart,Live Betteer! Buy products at offer price , Dont miss this opprutunity</p>
+        </div>
+    <button onclick="changecolor()">change color
+    </button>
     </div>
     <div class="picture" id="home2">
        <img src="image/headphone.jpeg" alt="headphone"> 
@@ -133,6 +144,17 @@
     </p>
 </div>
 </div>
+
+<div class="personal">
+    <div class="p1">
+<h1> Register Here</h1>
+    </div>
+  <button class="bt" onclick="location.href='web.html'">Register Now</button>
+  </div>
+<div class="p2">
+    <p>Click Here to Know Further Details</p>
+</div>
+</div>
 <footer class="footer">
 <div class=" footer-logo">
     <h2>Shop-Easy</h2>
@@ -154,8 +176,14 @@
    <a href="https://x.com/?lang=en-in" target="_blank" >
     <i class="fa-brands fa-square-twitter" style="color: white"></i></a>
   <a href="https://www.facebook.com/" target="_blank" >
-    <i class="fa-brands fa-square-facebook" style="color: white"></i>
+    <i class="fa-brands fa-square-facebook" style="color: white"></i> 
 </div>
 </footer>
+<script> 
+    function changecolor()
+    {let text=document.getElementById("text"); 
+    text.style.color="blue";
+    }
+</script>
 </body>
 </html>
